@@ -1,0 +1,6 @@
+# Keep shell scripts and R code with LF line endings on every checkout,
+# so Slurm and bash on Linux never see CRLF.
+* text=auto eol=lf
+*.RData binary
+*.rds binary
+*.zip binary

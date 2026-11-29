@@ -1,0 +1,10 @@
+# Check out every text file with LF endings on every platform: the reporting layer's md5 checks
+# need LF. arc_rerun/.gitattributes and paper_draft/rerun_report/arc/.gitattributes keep their
+# own rules.
+* text=auto eol=lf
+*.RData binary
+*.rds binary
+*.gz binary
+*.zip binary
+*.pdf binary
+*.png binary

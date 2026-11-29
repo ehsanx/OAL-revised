@@ -1,0 +1,3 @@
+# Keep the Sockeye script and its toy test with LF line endings on every checkout,
+# so the md5 that README.md step 1 records for hal_effective_psdiag.R stays valid.
+*.R text eol=lf

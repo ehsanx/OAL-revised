@@ -1,0 +1,27 @@
+# Outputs the bundle writes on the cluster (make_zip.py LEAVE_OUT / GENERATED); never committed
+arc_rerun/results/
+arc_rerun/Rlib/
+arc_rerun/logs/
+arc_rerun/setup_records/
+arc_rerun/data/dgp/
+arc_rerun/data/sim/
+arc_rerun/setup_record*.txt
+arc_rerun/BUILD-INFO.txt
+arc_rerun/MD5SUMS.txt
+*.zip
+__pycache__/
+
+# GLiDeR source is fetched separately. Keep the local source out of the repository.
+arc_rerun/R/third_party/GLiDeR_Rfunctions.txt
+
+# NHANES-derived outputs of the anchor build and Quarto caches
+anchor_build/data/
+anchor_build/*_cache/
+anchor_build/*_files/
+anchor_build/*.html
+
+# R and editor files
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
